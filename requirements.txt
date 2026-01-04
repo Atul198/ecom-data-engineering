@@ -1,0 +1,11 @@
+pandas
+sqlalchemy
+psycopg2-binary
+apache-airflow
+matplotlib
+seaborn
+ipykernel
+scikit-learn
+openpyxl
+pyarrow
+
